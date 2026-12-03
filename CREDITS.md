@@ -7,7 +7,7 @@ All photos are public domain or CC0, from Wikimedia Commons, except the Spiritua
 | Macro Dashboard | Eccles Building (Federal Reserve Board) | Federal Reserve, public domain — https://commons.wikimedia.org/wiki/File:Eccles_Building_(26088200676).jpg |
 | National Debt | U.S. Capitol dome | Carol M. Highsmith, Library of Congress, public domain — https://commons.wikimedia.org/wiki/File:U.S._Capitol_dome,_Washington,_D.C_LCCN2011630889.tif |
 | Before and After the Fed | Bank run in Michigan, February 1933 | Public domain — https://commons.wikimedia.org/wiki/File:Bank_Run_in_Michigan,_USA,_February_1933.jpg |
-| Inside the Fed | Federal Reserve facade illustration | My own artwork, drawn for the Inside the Fed site |
+| Inside the Fed | Entrance to the FOMC Board Room, Eccles Building | Federal Reserve Board photo (Flickr), via Wikimedia Commons — https://commons.wikimedia.org/wiki/File:The_Entrance_to_the_FOMC_Board_Room.jpg |
 | Income Inequality | Dusk view of the Manhattan skyline | Carol M. Highsmith, Library of Congress, public domain — https://commons.wikimedia.org/wiki/File:Dusk_view_of_Manhattan_Skyline,_New_York,_New_York_LCCN2011632074.tif |
 | Valuation Desk | Wide-angle New York Stock Exchange | Billie Grace Ward, CC0 — https://commons.wikimedia.org/wiki/File:Wide-Angle_New_York_Stock_Exchange_(51680640260).jpg |
 | Investment Property Analyzer | Queen Anne Victorian house, Ouray, Colorado | Carol M. Highsmith, Library of Congress, public domain — https://commons.wikimedia.org/wiki/File:Queen_Anne_Victorian_House_in_Ouray,_Colorado_LCCN2015632369.tif |
