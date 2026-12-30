@@ -1,6 +1,6 @@
 # Photo credits
 
-All photos are public domain or CC0, from Wikimedia Commons, except the Spirituality tile, which is my own photo.
+All photos are public domain or CC0, from Wikimedia Commons, except the Spirituality tile, which is my own photo, and the Transcriber tile, which is an original graphic.
 
 | Tile | Photo | Source |
 |---|---|---|
@@ -19,3 +19,4 @@ All photos are public domain or CC0, from Wikimedia Commons, except the Spiritua
 | Oral Final Quiz Bot | Students studying in the Sias library | Gary Todd, CC0 — https://commons.wikimedia.org/wiki/File:Sias_Library_-_Students_Studying_2017.jpg |
 | Intro to Corp. Fin. | HP-12C financial calculator | Pittigrilli, CC0 — https://commons.wikimedia.org/wiki/File:Financial_Calculator_Hewlett-Packard_HP-12C_built_from_1981,_this_item_was_produced_in_1988.jpg |
 | Awesome Books About God and Jesus | Sunset clouds over a lake in Montana | My own photo |
+| Transcriber | Sound wave graphic | Original graphic made for this site |
